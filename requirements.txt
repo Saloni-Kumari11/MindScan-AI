@@ -1,0 +1,17 @@
+streamlit>=1.50
+numpy
+pandas
+scipy
+scikit-learn
+joblib
+librosa
+soundfile
+shap
+eli5
+Pillow
+transformers
+torch
+deepface
+tf-keras
+opencv-python-headless
+pytest
